@@ -1,0 +1,145 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #010758, #490d61);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.hero {
+    width: 100%;
+    max-width: 650px;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 45px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.hero h1 span {
+    color: #ff2963;
+    border-bottom: 4px solid #ff2963;
+    padding-bottom: 7px;
+}
+
+textarea {
+    width: 100%;
+    height: 250px;
+    background: #403d84;
+    color: white;
+    font-size: 18px;
+    border: 0;
+    outline: none;
+    padding: 20px;
+    border-radius: 10px;
+    resize: none;
+    margin-bottom: 25px;
+}
+
+textarea::placeholder {
+    color: #ddd;
+    font-size: 18px;
+}
+
+.row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+select {
+    flex: 1;
+    height: 55px;
+    padding: 0 15px;
+    border: 0;
+    outline: none;
+    border-radius: 35px;
+    background: #fff;
+    color: #333;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button {
+    background: #ff2963;
+    color: white;
+    border: 0;
+    outline: none;
+    border-radius: 35px;
+    padding: 15px 30px;
+    font-size: 17px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e6004c;
+    transform: scale(1.05);
+}
+
+button img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+/* Tablet View */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    textarea {
+        height: 220px;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+        margin-bottom: 30px;
+    }
+
+    textarea {
+        height: 200px;
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    .row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    select,
+    button {
+        width: 100%;
+        height: 50px;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
